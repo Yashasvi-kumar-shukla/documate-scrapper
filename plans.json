@@ -9,9 +9,9 @@
     },
     {
       "operatorName": "Jio",
-      "name": "3GB/Day (3 Days)",
-      "price": 39,
-      "days": 3,
+      "name": "UNLIMITED DATA (2 Days)",
+      "price": 25,
+      "days": 2,
       "upiId": "jio@axisbank"
     },
     {
@@ -26,13 +26,6 @@
       "name": "3GB (3 Days)",
       "price": 55,
       "days": 3,
-      "upiId": "jio@axisbank"
-    },
-    {
-      "operatorName": "Jio",
-      "name": "6GB (7 Days)",
-      "price": 69,
-      "days": 7,
       "upiId": "jio@axisbank"
     },
     {
@@ -65,6 +58,20 @@
     },
     {
       "operatorName": "Jio",
+      "name": "10GB (28 Days)",
+      "price": 175,
+      "days": 28,
+      "upiId": "jio@axisbank"
+    },
+    {
+      "operatorName": "Jio",
+      "name": "Voice + Data Pack (28 Days)",
+      "price": 177,
+      "days": 28,
+      "upiId": "jio@axisbank"
+    },
+    {
+      "operatorName": "Jio",
       "name": "2GB (28 Days)",
       "price": 189,
       "days": 28,
@@ -86,9 +93,9 @@
     },
     {
       "operatorName": "Jio",
-      "name": "40GB (30 Days)",
-      "price": 289,
-      "days": 30,
+      "name": "3GB (28 Days)",
+      "price": 298,
+      "days": 28,
       "upiId": "jio@axisbank"
     },
     {
@@ -128,27 +135,6 @@
     },
     {
       "operatorName": "Jio",
-      "name": "Voice + Data Pack (84 Days)",
-      "price": 448,
-      "days": 84,
-      "upiId": "jio@axisbank"
-    },
-    {
-      "operatorName": "Jio",
-      "name": "2GB/Day (28 Days)",
-      "price": 459,
-      "days": 28,
-      "upiId": "jio@axisbank"
-    },
-    {
-      "operatorName": "Jio",
-      "name": "1.5GB/Day (28 Days)",
-      "price": 495,
-      "days": 28,
-      "upiId": "jio@axisbank"
-    },
-    {
-      "operatorName": "Jio",
       "name": "90GB (84 Days)",
       "price": 550,
       "days": 84,
@@ -156,16 +142,37 @@
     },
     {
       "operatorName": "Jio",
-      "name": "2GB/Day (84 Days)",
-      "price": 859,
-      "days": 84,
+      "name": "1.5GB/Day (70 Days)",
+      "price": 666,
+      "days": 70,
       "upiId": "jio@axisbank"
     },
     {
       "operatorName": "Jio",
-      "name": "2.5GB/Day (200 Days)",
-      "price": 2025,
-      "days": 200,
+      "name": "2GB/Day (90 Days)",
+      "price": 899,
+      "days": 90,
+      "upiId": "jio@axisbank"
+    },
+    {
+      "operatorName": "Jio",
+      "name": "2GB/Day (98 Days)",
+      "price": 999,
+      "days": 98,
+      "upiId": "jio@axisbank"
+    },
+    {
+      "operatorName": "Jio",
+      "name": "365GB (365 Days)",
+      "price": 2000,
+      "days": 365,
+      "upiId": "jio@axisbank"
+    },
+    {
+      "operatorName": "Jio",
+      "name": "3GB (365 Days)",
+      "price": 2799,
+      "days": 365,
       "upiId": "jio@axisbank"
     },
     {
@@ -242,13 +249,6 @@
     },
     {
       "operatorName": "Airtel",
-      "name": "12 GB (30 Days)",
-      "price": 161,
-      "days": 30,
-      "upiId": "airtel@axisbank"
-    },
-    {
-      "operatorName": "Airtel",
       "name": "Voice + Data Pack (28 Days)",
       "price": 185,
       "days": 28,
@@ -284,22 +284,22 @@
     },
     {
       "operatorName": "Airtel",
-      "name": "Voice + Data Pack (28 Days)",
-      "price": 349,
-      "days": 28,
-      "upiId": "airtel@axisbank"
-    },
-    {
-      "operatorName": "Airtel",
-      "name": "Voice + Data Pack (30 Days)",
-      "price": 379,
-      "days": 30,
-      "upiId": "airtel@axisbank"
-    },
-    {
-      "operatorName": "Airtel",
       "name": "Voice + Data Pack (84 Days)",
       "price": 469,
+      "days": 84,
+      "upiId": "airtel@axisbank"
+    },
+    {
+      "operatorName": "Airtel",
+      "name": "6 GB (77 Days)",
+      "price": 489,
+      "days": 77,
+      "upiId": "airtel@axisbank"
+    },
+    {
+      "operatorName": "Airtel",
+      "name": "7 GB (84 Days)",
+      "price": 548,
       "days": 84,
       "upiId": "airtel@axisbank"
     },
@@ -314,6 +314,20 @@
       "operatorName": "Airtel",
       "name": "Voice + Data Pack (365 Days)",
       "price": 1849,
+      "days": 365,
+      "upiId": "airtel@axisbank"
+    },
+    {
+      "operatorName": "Airtel",
+      "name": "30GB (365 Days)",
+      "price": 2249,
+      "days": 365,
+      "upiId": "airtel@axisbank"
+    },
+    {
+      "operatorName": "Airtel",
+      "name": "Voice + Data Pack (365 Days)",
+      "price": 3999,
       "days": 365,
       "upiId": "airtel@axisbank"
     }
@@ -384,9 +398,9 @@
     },
     {
       "operatorName": "Vi",
-      "name": "2GB (28 Days)",
-      "price": 199,
-      "days": 28,
+      "name": "1.5GB/Day (30 Days)",
+      "price": 208,
+      "days": 30,
       "upiId": "vi@axisbank"
     },
     {
@@ -426,13 +440,6 @@
     },
     {
       "operatorName": "Vi",
-      "name": "1.5GB/Day (28 Days)",
-      "price": 349,
-      "days": 28,
-      "upiId": "vi@axisbank"
-    },
-    {
-      "operatorName": "Vi",
       "name": "2GB/Day (28 Days)",
       "price": 365,
       "days": 28,
@@ -447,16 +454,16 @@
     },
     {
       "operatorName": "Vi",
-      "name": "UNLIMITED DATA (28 Days)",
-      "price": 399,
-      "days": 28,
+      "name": "UNLIMITED DATA (84 Days)",
+      "price": 1099,
+      "days": 84,
       "upiId": "vi@axisbank"
     },
     {
       "operatorName": "Vi",
-      "name": "UNLIMITED DATA (28 Days)",
-      "price": 435,
-      "days": 28,
+      "name": "50GB (365 Days)",
+      "price": 1189,
+      "days": 365,
       "upiId": "vi@axisbank"
     },
     {
@@ -547,23 +554,16 @@
     },
     {
       "operatorName": "BSNL",
-      "name": "8GB (7 Days)",
-      "price": 58,
-      "days": 7,
-      "upiId": "bsnl@sbi"
-    },
-    {
-      "operatorName": "BSNL",
-      "name": "1GB/Day (30 Days)",
-      "price": 69,
-      "days": 30,
-      "upiId": "bsnl@sbi"
-    },
-    {
-      "operatorName": "BSNL",
       "name": "3GB (35 Days)",
       "price": 107,
       "days": 35,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
+      "name": "3GB (20 Days)",
+      "price": 107,
+      "days": 20,
       "upiId": "bsnl@sbi"
     },
     {
@@ -582,6 +582,13 @@
     },
     {
       "operatorName": "BSNL",
+      "name": "Voice + Data Pack (30 Days)",
+      "price": 184,
+      "days": 30,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
       "name": "40GB (30 Days)",
       "price": 198,
       "days": 30,
@@ -589,9 +596,9 @@
     },
     {
       "operatorName": "BSNL",
-      "name": "2GB/Day (30 Days)",
-      "price": 228,
-      "days": 30,
+      "name": "10GB (56 Days)",
+      "price": 319,
+      "days": 56,
       "upiId": "bsnl@sbi"
     },
     {
@@ -599,6 +606,27 @@
       "name": "15GB (365 Days)",
       "price": 321,
       "days": 365,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
+      "name": "300GB (28 Days)",
+      "price": 349,
+      "days": 28,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
+      "name": "Voice + Data Pack (80 Days)",
+      "price": 439,
+      "days": 80,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
+      "name": "Voice + Data Pack (90 Days)",
+      "price": 439,
+      "days": 90,
       "upiId": "bsnl@sbi"
     },
     {
@@ -617,13 +645,6 @@
     },
     {
       "operatorName": "BSNL",
-      "name": "24GB (165 Days)",
-      "price": 897,
-      "days": 165,
-      "upiId": "bsnl@sbi"
-    },
-    {
-      "operatorName": "BSNL",
       "name": "32GB (300 Days)",
       "price": 1499,
       "days": 300,
@@ -633,6 +654,13 @@
       "operatorName": "BSNL",
       "name": "2GB/Day (365 Days)",
       "price": 1551,
+      "days": 365,
+      "upiId": "bsnl@sbi"
+    },
+    {
+      "operatorName": "BSNL",
+      "name": "Voice + Data Pack (365 Days)",
+      "price": 1967,
       "days": 365,
       "upiId": "bsnl@sbi"
     }
